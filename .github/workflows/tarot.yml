@@ -1,0 +1,26 @@
+name: Daily tarot
+on:
+  push:
+    branches: [main]
+    paths: ['draw.py', '.github/workflows/tarot.yml']
+  schedule:
+    - cron: '7 4,5,10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - run: |
+          python3 draw.py
+          git add tarot.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Draw today's tarot card"
+            git push
+          fi
