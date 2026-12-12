@@ -15,10 +15,10 @@ mostly backend, occasionally frontend, always curious.
 <h3 align="center"><em>card of the day</em></h3>
 <!-- daily -->
 <p align="center">✧　☽　✧</p>
-<p align="center"><img src="./cards/02_High_Priestess.jpg" width="210" alt="the high priestess — upright"></p>
-<p align="center"><strong>the high priestess</strong><br><code>intuition · silence</code></p>
-<p align="center"><em>listen for the thought you keep interrupting.</em></p>
-<p align="center"><sub>December 11, 2026 · new york　🌒 waxing crescent　·　<a href="./archive.md">lunar archive</a></sub></p>
+<p align="center"><img src="./cards/Pents11.jpg" width="210" alt="page of pentacles — upright"></p>
+<p align="center"><strong>page of pentacles</strong><br><code>study</code></p>
+<p align="center"><em>open the book you keep meaning to read.</em></p>
+<p align="center"><sub>December 12, 2026 · new york　🌒 waxing crescent　·　<a href="./archive.md">lunar archive</a></sub></p>
 <!-- /daily -->
 
 ---
