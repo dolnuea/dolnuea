@@ -13,7 +13,13 @@ mostly backend, occasionally frontend, always curious.
 
 <p align="center">─── ✦ ───</p>
 <h3 align="center"><em>card of the day</em></h3>
-<p align="center"><img src="./tarot.svg" width="510" alt="Daily tarot draw for New York"></p>
+<!-- daily -->
+<p align="center">✧　☽　✧</p>
+<p align="center"><img src="./cards/02_High_Priestess.jpg" width="210" alt="the high priestess — upright"></p>
+<p align="center"><strong>the high priestess</strong><br><code>intuition · silence</code></p>
+<p align="center"><em>listen for the thought you keep interrupting.</em></p>
+<p align="center"><sub>December 11, 2026 · new york　🌒 waxing crescent　·　<a href="./archive.md">lunar archive</a></sub></p>
+<!-- /daily -->
 
 ---
 

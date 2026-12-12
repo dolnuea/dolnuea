@@ -1,0 +1,9 @@
+# ☽ lunar archive ☾
+
+Upright draws · New York dates · approximate moon phases
+
+Date | Card | Moon | Reflection
+--- | --- | --- | ---
+2026-12-11 | [the high priestess](./cards/02_High_Priestess.jpg) | 🌒 waxing crescent | listen for the thought you keep interrupting.
+
+Illustrations by Pamela Colman Smith for the 1909 Rider–Waite–Smith deck. Scans restored by [Steve P.](https://steve-p.org/cards/RWSa.html) via [mixvlad/TarotCards](https://github.com/mixvlad/TarotCards/tree/840b84d012c6b74dc1634fa2d00d1b21f5b28093/tarot/rider-waite/720px).

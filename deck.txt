@@ -1,0 +1,78 @@
+00_Fool.jpg|the fool|beginnings · trust|leave room for a good surprise.
+01_Magician.jpg|the magician|skill · intent|start with what’s already on your desk.
+02_High_Priestess.jpg|the high priestess|intuition · silence|listen for the thought you keep interrupting.
+03_Empress.jpg|the empress|care · creation|give a small idea a little sunlight.
+04_Emperor.jpg|the emperor|structure · order|a clear boundary can make room to play.
+05_Hierophant.jpg|the hierophant|learning · ritual|ask someone how they learned their craft.
+06_Lovers.jpg|the lovers|connection · choice|make time for someone who gets your weird.
+07_Chariot.jpg|the chariot|direction · will|pick a destination before picking up speed.
+08_Strength.jpg|strength|courage · patience|try a softer touch today.
+09_Hermit.jpg|the hermit|solitude · insight|take a walk without headphones.
+10_Wheel_of_Fortune.jpg|wheel of fortune|change · cycles|leave a little space in your plans.
+11_Justice.jpg|justice|balance · truth|give yourself a fair hearing, too.
+12_Hanged_Man.jpg|the hanged man|pause · perspective|sleep on the question.
+13_Death.jpg|death|endings · renewal|let an old version of you retire.
+14_Temperance.jpg|temperance|balance · blending|find a pace you can keep.
+15_Devil.jpg|the devil|desire · habits|notice what keeps pulling you back.
+16_Tower.jpg|the tower|release · change|keep what still feels true.
+17_Star.jpg|the star|hope · renewal|make a wish. write down the first step.
+18_Moon.jpg|the moon|intuition · dreams|let your eyes adjust to the dark.
+19_Sun.jpg|the sun|joy · clarity|let a good thing be simple.
+20_Judgement.jpg|judgement|reflection · calling|what would you choose again?
+21_World.jpg|the world|completion · wholeness|take a moment to admire what you finished.
+Cups01.jpg|ace of cups|openness|let yourself be moved by something small.
+Cups02.jpg|two of cups|connection|tell someone what you appreciate about them.
+Cups03.jpg|three of cups|friendship|make the group chat plans real.
+Cups04.jpg|four of cups|reflection|look again at the offer you set aside.
+Cups05.jpg|five of cups|grief|give yourself time to miss what mattered.
+Cups06.jpg|six of cups|nostalgia|play a song your younger self loved.
+Cups07.jpg|seven of cups|possibility|choose one daydream to try out.
+Cups08.jpg|eight of cups|departure|you can leave a good thing you’ve outgrown.
+Cups09.jpg|nine of cups|satisfaction|enjoy a wish that already came true.
+Cups10.jpg|ten of cups|belonging|make a little room at your table.
+Cups11.jpg|page of cups|wonder|follow the strange idea in the margins.
+Cups12.jpg|knight of cups|romance|send the note you keep rewriting.
+Cups13.jpg|queen of cups|empathy|listen without rushing to fix it.
+Cups14.jpg|king of cups|balance|let the feeling settle before you speak.
+Pents01.jpg|ace of pentacles|opportunity|plant something you can tend each day.
+Pents02.jpg|two of pentacles|adaptability|leave space between commitments.
+Pents03.jpg|three of pentacles|craft|invite a second pair of eyes.
+Pents04.jpg|four of pentacles|security|notice what you’re holding too tightly.
+Pents05.jpg|five of pentacles|support|let someone share the weight.
+Pents06.jpg|six of pentacles|generosity|give what you can comfortably spare.
+Pents07.jpg|seven of pentacles|patience|check the roots before judging the blooms.
+Pents08.jpg|eight of pentacles|practice|repeat one small skill with care.
+Pents09.jpg|nine of pentacles|independence|enjoy something you built yourself.
+Pents10.jpg|ten of pentacles|legacy|pass along something worth keeping.
+Pents11.jpg|page of pentacles|study|open the book you keep meaning to read.
+Pents12.jpg|knight of pentacles|steadiness|keep one quiet promise to yourself.
+Pents13.jpg|queen of pentacles|care|make your corner of the world more comfortable.
+Pents14.jpg|king of pentacles|stability|put something aside for your future self.
+Swords01.jpg|ace of swords|clarity|write the question in one sentence.
+Swords02.jpg|two of swords|choice|name the tradeoff you’ve been avoiding.
+Swords03.jpg|three of swords|heartache|give a difficult feeling an honest name.
+Swords04.jpg|four of swords|rest|take a break before you need one.
+Swords05.jpg|five of swords|conflict|ask what winning would actually cost.
+Swords06.jpg|six of swords|transition|travel a little lighter today.
+Swords07.jpg|seven of swords|strategy|keep a new idea private while it grows.
+Swords08.jpg|eight of swords|perspective|test one limit you’ve been assuming.
+Swords09.jpg|nine of swords|worry|put the midnight thoughts down on paper.
+Swords10.jpg|ten of swords|closure|let the last chapter end.
+Swords11.jpg|page of swords|curiosity|ask the obvious question anyway.
+Swords12.jpg|knight of swords|momentum|check the direction before speeding up.
+Swords13.jpg|queen of swords|discernment|say precisely what you mean.
+Swords14.jpg|king of swords|reason|look for evidence that could change your mind.
+Wands01.jpg|ace of wands|inspiration|start while the idea still feels electric.
+Wands02.jpg|two of wands|planning|sketch a route beyond the familiar.
+Wands03.jpg|three of wands|expansion|send your work a little farther afield.
+Wands04.jpg|four of wands|celebration|mark the milestone with your people.
+Wands05.jpg|five of wands|friction|let a disagreement sharpen the idea.
+Wands06.jpg|six of wands|recognition|accept the compliment without editing it.
+Wands07.jpg|seven of wands|conviction|hold your ground on what matters.
+Wands08.jpg|eight of wands|movement|answer the message that starts things moving.
+Wands09.jpg|nine of wands|resilience|protect the energy you have left.
+Wands10.jpg|ten of wands|burden|hand off one thing you don’t need to carry.
+Wands11.jpg|page of wands|discovery|take the interesting detour.
+Wands12.jpg|knight of wands|adventure|try something before you feel ready.
+Wands13.jpg|queen of wands|confidence|let yourself take up space.
+Wands14.jpg|king of wands|vision|tell someone what you hope to build.
