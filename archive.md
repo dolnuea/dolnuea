@@ -4,6 +4,7 @@ Upright draws · New York dates · approximate moon phases
 
 Date | Card | Moon | Reflection
 --- | --- | --- | ---
+2026-12-13 | [the devil](./cards/15_Devil.jpg) | 🌒 waxing crescent | notice what keeps pulling you back.
 2026-12-12 | [page of pentacles](./cards/Pents11.jpg) | 🌒 waxing crescent | open the book you keep meaning to read.
 2026-12-11 | [the high priestess](./cards/02_High_Priestess.jpg) | 🌒 waxing crescent | listen for the thought you keep interrupting.
 
