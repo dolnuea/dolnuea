@@ -4,6 +4,7 @@ Upright draws · New York dates · approximate moon phases
 
 Date | Card | Moon | Reflection
 --- | --- | --- | ---
+2026-12-15 | [queen of wands](./cards/Wands13.jpg) | 🌓 first quarter | let yourself take up space.
 2026-12-14 | [nine of pentacles](./cards/Pents09.jpg) | 🌒 waxing crescent | enjoy something you built yourself.
 2026-12-13 | [the devil](./cards/15_Devil.jpg) | 🌒 waxing crescent | notice what keeps pulling you back.
 2026-12-12 | [page of pentacles](./cards/Pents11.jpg) | 🌒 waxing crescent | open the book you keep meaning to read.
