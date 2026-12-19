@@ -4,6 +4,7 @@ Upright draws · New York dates · approximate moon phases
 
 Date | Card | Moon | Reflection
 --- | --- | --- | ---
+2026-12-19 | [judgement](./cards/20_Judgement.jpg) | 🌔 waxing gibbous | what would you choose again?
 2026-12-18 | [six of wands](./cards/Wands06.jpg) | 🌔 waxing gibbous | accept the compliment without editing it.
 2026-12-17 | [page of wands](./cards/Wands11.jpg) | 🌓 first quarter | take the interesting detour.
 2026-12-16 | [ace of pentacles](./cards/Pents01.jpg) | 🌓 first quarter | plant something you can tend each day.
