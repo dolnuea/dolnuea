@@ -15,10 +15,10 @@ mostly backend, occasionally frontend, always curious.
 <h3 align="center"><em>card of the day</em></h3>
 <!-- daily -->
 <p align="center">✧　☽　✧</p>
-<p align="center"><img src="./cards/18_Moon.jpg" width="210" alt="the moon — upright"></p>
-<p align="center"><strong>the moon</strong><br><code>intuition · dreams</code></p>
-<p align="center"><em>let your eyes adjust to the dark.</em></p>
-<p align="center"><sub>December 21, 2026 · new york　🌔 waxing gibbous　·　<a href="./archive.md">lunar archive</a></sub></p>
+<p align="center"><img src="./cards/Swords08.jpg" width="210" alt="eight of swords — upright"></p>
+<p align="center"><strong>eight of swords</strong><br><code>perspective</code></p>
+<p align="center"><em>test one limit you’ve been assuming.</em></p>
+<p align="center"><sub>December 22, 2026 · new york　🌕 full moon　·　<a href="./archive.md">lunar archive</a></sub></p>
 <!-- /daily -->
 
 ---

@@ -4,6 +4,7 @@ Upright draws · New York dates · approximate moon phases
 
 Date | Card | Moon | Reflection
 --- | --- | --- | ---
+2026-12-22 | [eight of swords](./cards/Swords08.jpg) | 🌕 full moon | test one limit you’ve been assuming.
 2026-12-21 | [the moon](./cards/18_Moon.jpg) | 🌔 waxing gibbous | let your eyes adjust to the dark.
 2026-12-20 | [four of cups](./cards/Cups04.jpg) | 🌔 waxing gibbous | look again at the offer you set aside.
 2026-12-19 | [judgement](./cards/20_Judgement.jpg) | 🌔 waxing gibbous | what would you choose again?
