@@ -15,10 +15,10 @@ mostly backend, occasionally frontend, always curious.
 <h3 align="center"><em>card of the day</em></h3>
 <!-- daily -->
 <p align="center">✧　☽　✧</p>
-<p align="center"><img src="./cards/Swords12.jpg" width="210" alt="knight of swords — upright"></p>
-<p align="center"><strong>knight of swords</strong><br><code>momentum</code></p>
-<p align="center"><em>check the direction before speeding up.</em></p>
-<p align="center"><sub>December 23, 2026 · new york　🌕 full moon　·　<a href="./archive.md">lunar archive</a></sub></p>
+<p align="center"><img src="./cards/07_Chariot.jpg" width="210" alt="the chariot — upright"></p>
+<p align="center"><strong>the chariot</strong><br><code>direction · will</code></p>
+<p align="center"><em>pick a destination before picking up speed.</em></p>
+<p align="center"><sub>December 24, 2026 · new york　🌕 full moon　·　<a href="./archive.md">lunar archive</a></sub></p>
 <!-- /daily -->
 
 ---
