@@ -15,10 +15,10 @@ mostly backend, occasionally frontend, always curious.
 <h3 align="center"><em>card of the day</em></h3>
 <!-- daily -->
 <p align="center">✧　☽　✧</p>
-<p align="center"><img src="./cards/Wands09.jpg" width="210" alt="nine of wands — upright"></p>
-<p align="center"><strong>nine of wands</strong><br><code>resilience</code></p>
-<p align="center"><em>protect the energy you have left.</em></p>
-<p align="center"><sub>December 27, 2026 · new york　🌖 waning gibbous　·　<a href="./archive.md">lunar archive</a></sub></p>
+<p align="center"><img src="./cards/Cups12.jpg" width="210" alt="knight of cups — upright"></p>
+<p align="center"><strong>knight of cups</strong><br><code>romance</code></p>
+<p align="center"><em>send the note you keep rewriting.</em></p>
+<p align="center"><sub>December 28, 2026 · new york　🌖 waning gibbous　·　<a href="./archive.md">lunar archive</a></sub></p>
 <!-- /daily -->
 
 ---

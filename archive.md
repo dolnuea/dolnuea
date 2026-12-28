@@ -4,6 +4,7 @@ Upright draws · New York dates · approximate moon phases
 
 Date | Card | Moon | Reflection
 --- | --- | --- | ---
+2026-12-28 | [knight of cups](./cards/Cups12.jpg) | 🌖 waning gibbous | send the note you keep rewriting.
 2026-12-27 | [nine of wands](./cards/Wands09.jpg) | 🌖 waning gibbous | protect the energy you have left.
 2026-12-26 | [ten of pentacles](./cards/Pents10.jpg) | 🌖 waning gibbous | pass along something worth keeping.
 2026-12-25 | [king of swords](./cards/Swords14.jpg) | 🌕 full moon | look for evidence that could change your mind.
