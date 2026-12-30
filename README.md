@@ -15,10 +15,10 @@ mostly backend, occasionally frontend, always curious.
 <h3 align="center"><em>card of the day</em></h3>
 <!-- daily -->
 <p align="center">✧　☽　✧</p>
-<p align="center"><img src="./cards/Pents02.jpg" width="210" alt="two of pentacles — upright"></p>
-<p align="center"><strong>two of pentacles</strong><br><code>adaptability</code></p>
-<p align="center"><em>leave space between commitments.</em></p>
-<p align="center"><sub>December 29, 2026 · new york　🌖 waning gibbous　·　<a href="./archive.md">lunar archive</a></sub></p>
+<p align="center"><img src="./cards/04_Emperor.jpg" width="210" alt="the emperor — upright"></p>
+<p align="center"><strong>the emperor</strong><br><code>structure · order</code></p>
+<p align="center"><em>a clear boundary can make room to play.</em></p>
+<p align="center"><sub>December 30, 2026 · new york　🌗 last quarter　·　<a href="./archive.md">lunar archive</a></sub></p>
 <!-- /daily -->
 
 ---

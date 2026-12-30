@@ -4,6 +4,7 @@ Upright draws · New York dates · approximate moon phases
 
 Date | Card | Moon | Reflection
 --- | --- | --- | ---
+2026-12-30 | [the emperor](./cards/04_Emperor.jpg) | 🌗 last quarter | a clear boundary can make room to play.
 2026-12-29 | [two of pentacles](./cards/Pents02.jpg) | 🌖 waning gibbous | leave space between commitments.
 2026-12-28 | [knight of cups](./cards/Cups12.jpg) | 🌖 waning gibbous | send the note you keep rewriting.
 2026-12-27 | [nine of wands](./cards/Wands09.jpg) | 🌖 waning gibbous | protect the energy you have left.
