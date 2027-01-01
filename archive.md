@@ -4,6 +4,7 @@ Upright draws · New York dates · approximate moon phases
 
 Date | Card | Moon | Reflection
 --- | --- | --- | ---
+2027-01-01 | [four of wands](./cards/Wands04.jpg) | 🌗 last quarter | mark the milestone with your people.
 2026-12-31 | [the hermit](./cards/09_Hermit.jpg) | 🌗 last quarter | take a walk without headphones.
 2026-12-30 | [the emperor](./cards/04_Emperor.jpg) | 🌗 last quarter | a clear boundary can make room to play.
 2026-12-29 | [two of pentacles](./cards/Pents02.jpg) | 🌖 waning gibbous | leave space between commitments.
